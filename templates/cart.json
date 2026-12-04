@@ -16,7 +16,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>Our warehouse will be closed until 8/5</strong>. Any orders submitted after 7/31 will experience small shipping delays. Thank you for your patience. </p>",
+            "text": "<p><strong>Delayed shipping expected through 12/8</strong>. We are relocating warehouses - shipping will take 2-3 business days longer than usual.&nbsp;</p><p>Thank you for your patience.&nbsp;</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
